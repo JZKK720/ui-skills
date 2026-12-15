@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-01T06:40:06.274Z",
+  "generatedAt": "2026-12-15T06:34:51.560Z",
   "repositories": {
     "atisawd/boxicons": {
       "stars": 3179,
-      "forks": 315,
+      "forks": 314,
       "license": "MIT",
-      "pushedAt": "2026-02-16T01:36:14Z",
-      "updatedAt": "2026-11-26T14:38:27Z",
+      "pushedAt": "2026-12-09T20:19:18Z",
+      "updatedAt": "2026-12-10T07:39:33Z",
       "archived": false
     },
     "carbon-design-system/carbon": {
-      "stars": 9663,
-      "forks": 2315,
+      "stars": 9698,
+      "forks": 2336,
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-01T03:13:56Z",
-      "updatedAt": "2026-11-30T20:17:26Z",
+      "pushedAt": "2026-12-15T03:05:52Z",
+      "updatedAt": "2026-12-15T02:34:15Z",
       "archived": false
     },
     "devicons/devicon": {
-      "stars": 11883,
-      "forks": 2446,
+      "stars": 11890,
+      "forks": 2450,
       "license": "MIT",
-      "pushedAt": "2026-11-29T07:39:42Z",
-      "updatedAt": "2026-11-30T21:51:34Z",
+      "pushedAt": "2026-12-14T19:17:39Z",
+      "updatedAt": "2026-12-13T11:51:43Z",
       "archived": false
     },
     "feathericons/feather": {
-      "stars": 26048,
-      "forks": 1280,
+      "stars": 26045,
+      "forks": 1279,
       "license": "MIT",
       "pushedAt": "2025-03-11T02:18:59Z",
-      "updatedAt": "2026-12-01T03:50:23Z",
+      "updatedAt": "2026-12-13T18:12:44Z",
       "archived": false
     },
     "google/material-design-icons": {
-      "stars": 54399,
-      "forks": 9755,
+      "stars": 54508,
+      "forks": 9743,
       "license": "Apache-2.0",
       "pushedAt": "2026-10-23T02:18:57Z",
-      "updatedAt": "2026-12-01T02:57:30Z",
+      "updatedAt": "2026-12-15T04:58:13Z",
       "archived": false
     },
     "grommet/grommet-icons": {
@@ -50,83 +50,83 @@
       "archived": false
     },
     "ibelick/ui-skills": {
-      "stars": 11578,
-      "forks": 572,
+      "stars": 12214,
+      "forks": 588,
       "license": "MIT",
-      "pushedAt": "2026-11-30T16:44:14Z",
-      "updatedAt": "2026-12-01T06:28:01Z",
+      "pushedAt": "2026-12-11T09:27:30Z",
+      "updatedAt": "2026-12-15T06:07:32Z",
       "archived": false
     },
     "iconoir-icons/iconoir": {
-      "stars": 4711,
-      "forks": 206,
+      "stars": 4742,
+      "forks": 207,
       "license": "MIT",
       "pushedAt": "2026-11-21T09:29:13Z",
-      "updatedAt": "2026-11-30T21:04:31Z",
+      "updatedAt": "2026-12-14T16:25:46Z",
       "archived": false
     },
     "ionic-team/ionicons": {
-      "stars": 18275,
-      "forks": 2048,
+      "stars": 18297,
+      "forks": 2045,
       "license": "MIT",
       "pushedAt": "2026-11-19T20:47:07Z",
-      "updatedAt": "2026-12-01T04:12:08Z",
+      "updatedAt": "2026-12-14T17:13:34Z",
       "archived": false
     },
     "klarr-agency/circum-icons": {
       "stars": 180,
-      "forks": 16,
+      "forks": 17,
       "license": "MPL-2.0",
       "pushedAt": "2024-04-20T18:44:19Z",
       "updatedAt": "2026-11-08T22:39:48Z",
       "archived": false
     },
     "lucide-icons/lucide": {
-      "stars": 26160,
-      "forks": 1744,
+      "stars": 26494,
+      "forks": 1794,
       "license": null,
-      "pushedAt": "2026-12-01T06:07:27Z",
-      "updatedAt": "2026-12-01T06:26:12Z",
+      "pushedAt": "2026-12-15T06:19:17Z",
+      "updatedAt": "2026-12-15T06:13:55Z",
       "archived": false
     },
     "phosphor-icons/core": {
-      "stars": 413,
+      "stars": 427,
       "forks": 61,
       "license": "MIT",
       "pushedAt": "2026-01-06T21:28:48Z",
-      "updatedAt": "2026-11-29T19:16:30Z",
+      "updatedAt": "2026-12-15T05:49:46Z",
       "archived": false
     },
     "radix-ui/icons": {
-      "stars": 2714,
-      "forks": 136,
+      "stars": 2719,
+      "forks": 140,
       "license": "MIT",
       "pushedAt": "2026-04-02T03:59:31Z",
-      "updatedAt": "2026-11-28T05:14:13Z",
+      "updatedAt": "2026-12-13T14:29:01Z",
       "archived": false
     },
     "remix-design/remixicon": {
-      "stars": 8476,
-      "forks": 568,
+      "stars": 8484,
+      "forks": 570,
       "license": null,
       "pushedAt": "2026-04-28T09:25:21Z",
-      "updatedAt": "2026-11-30T06:44:12Z",
+      "updatedAt": "2026-12-15T06:18:05Z",
       "archived": false
     },
     "tabler/tabler-icons": {
-      "stars": 22891,
-      "forks": 1301,
+      "stars": 23038,
+      "forks": 1302,
       "license": "MIT",
-      "pushedAt": "2026-11-30T23:59:10Z",
-      "updatedAt": "2026-12-01T06:26:23Z",
+      "pushedAt": "2026-12-14T21:19:42Z",
+      "updatedAt": "2026-12-15T06:02:41Z",
       "archived": false
     },
     "tailwindlabs/heroicons": {
-      "stars": 23937,
-      "forks": 1315,
+      "stars": 23948,
+      "forks": 1314,
       "license": "MIT",
       "pushedAt": "2026-05-12T13:51:18Z",
-      "updatedAt": "2026-12-01T00:04:05Z",
+      "updatedAt": "2026-12-15T05:31:10Z",
       "archived": false
     }
   }
